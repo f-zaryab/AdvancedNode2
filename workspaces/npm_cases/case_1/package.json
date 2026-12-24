@@ -1,0 +1,21 @@
+{
+  "name": "case_1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "packages/module_a",
+    "packages/module_b"
+  ],
+  "scripts": {
+    "hello-bin": "greet",
+    "start:a": "npm run start -w module_a",
+    "start:b": "npm run start -w module_b",
+    "start:all": "npm run start --workspaces"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
